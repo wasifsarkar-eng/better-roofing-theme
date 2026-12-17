@@ -1,0 +1,9 @@
+/*
+Theme Name: Better Roofing
+Template: salient
+Version: 1.0.0
+Description: Reference-matched Better Roofing presentation with Salient and WPBakery content and shared global sections.
+*/
+.br-gallery:hover {
+    cursor: pointer;
+}
